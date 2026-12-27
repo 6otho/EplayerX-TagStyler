@@ -498,7 +498,7 @@
       "borderColor": "#00000000",
       "groupId": "platform",
       "id": "platform_apple_tv_plus_wordmark",
-      "imageURL": "https://raw.githubusercontent.com/6otho/EplayerX-TagStyler/main/images/apple_tv_plus_wordmark.svg",
+      "imageURL": "https://raw.githubusercontent.com/6otho/EplayerX-TagStyler/4fec910564675608f07fc198f95408c44bf9151e/images/apple_tv_plus_wordmark.svg",
       "isEnabled": true,
       "name": "Apple TV+",
       "pattern": "(?i)\\b(?:apple[\\s._-]*tv(?:\\s*\\+|\\s*plus)?|atvp)\\b",
